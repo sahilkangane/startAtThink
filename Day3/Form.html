@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Demo HTML Page with All Tags and Attributes"
+    />
+    <title>Complete HTML Example</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Headings -->
+      <h1 title="Main Heading">Welcome to HTML Demo Page</h1>
+      <h2>Subheading H2</h2>
+      <h3>Subheading H3</h3>
+      <h4>Subheading H4</h4>
+      <h5>Subheading H5</h5>
+      <h6>Subheading H6</h6>
+
+      <hr />
+
+      <!-- Paragraphs with formatting -->
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis,
+        aut beatae? In dolorum possimus, blanditiis est voluptatibus culpa quod
+        quo ipsa. Saepe placeat porro dignissimos quis consectetur? Labore,
+        eveniet repellendus?
+      </p>
+      <section>
+        <!-- Lists -->
+         
+        <p><b>Unordered List:</b></p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <p><b>Ordered List:</b></p>
+        <ol type="A">
+          <li>Frontend</li>
+          <li>Backend</li>
+          <li>Database</li>
+        </ol>
+
+        <!-- Links -->
+        <p>
+          Visit
+          <a
+            href="https://www.google.com"
+            target="_blank"
+            title="Google Homepage"
+            >Google</a
+          >.
+        </p>
+
+        <!-- Image -->
+        <p>
+          <img
+            src="https://via.placeholder.com/150"
+            alt="Sample Image"
+            width="150"
+            height="150"
+          />
+        </p>
+
+        <!-- Table -->
+        <table border="1" cellpadding="5" cellspacing="0">
+          <thead>
+            <tr>
+              <th>Technology</th>
+              <th>Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>Structure</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Styling</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <hr />
+
+      <!-- Form -->
+      <form id="registrationForm" action="#" method="post">
+        <fieldset>
+          <legend>User Registration</legend>
+
+          <label for="username">Username:</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter username"
+            required
+          /><br /><br />
+
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+          /><br /><br />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          /><br /><br />
+
+          <label for="contact">Contact:</label>
+          <input
+            type="tel"
+            id="contact"
+            name="contact"
+            maxlength="10"
+          /><br /><br />
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" /><br /><br />
+
+          <label>Gender:</label>
+          <input type="radio" id="male" name="gender" value="Male" checked />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="Female" />
+          <label for="female">Female</label><br /><br />
+
+          <label>Skills:</label>
+          <input type="checkbox" id="html" name="skills" value="HTML" checked />
+          <label for="html">HTML</label>
+          <input type="checkbox" id="css" name="skills" value="CSS" />
+          <label for="css">CSS</label>
+          <input type="checkbox" id="js" name="skills" value="JS" />
+          <label for="js">JavaScript</label><br /><br />
+
+          <label for="resume">Upload Resume:</label>
+          <input
+            type="file"
+            id="resume"
+            name="resume"
+            accept=".pdf,.docx"
+          /><br /><br />
+
+          <label for="remarks">Remarks:</label>
+          <textarea
+            id="remarks"
+            name="remarks"
+            rows="4"
+            cols="40"
+            placeholder="Your remarks..."
+          ></textarea
+          ><br /><br />
+
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Reset" />
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>

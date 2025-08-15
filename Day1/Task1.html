@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Full HTML Tags Practice - Sahil's Profile"
+    />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahil's Full HTML Practice</title>
+    <base href="https://example.com/" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+      section {
+        border: 1px solid #2429c8;
+        margin: 10px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Sahil Kangane</h1>
+      <nav>
+        <a href="#about">About</a> | <a href="#projects">Projects</a> |
+        <a href="#contact">Contact</a>
+      </nav>
+      <hr />
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          <b>Bold Text</b>, <strong>Strong Text</strong>, <i>Italic Text</i>,
+          <em>Emphasized Text</em>, <u>Underlined</u>, <mark>Highlighted</mark>,
+          <small>Small text</small>, <del>Deleted text</del>,
+          <ins>Inserted text</ins>, <sub>Subscript</sub>,
+          <sup>Superscript</sup>.
+        </p>
+        <blockquote cite="https://www.example.com">
+          "Learning HTML deeply is the key to mastering web development."
+        </blockquote>
+        <q cite="https://www.example.com">HTML is fun</q>
+        <abbr title="Hypertext Markup Language">HTML</abbr> is powerful.
+        <address>My Address, Pune, Maharashtra</address>
+        <cite>My Portfolio</cite> by Sahil
+        <code>console.log("Hello");</code>
+        <pre>
+function hello() {
+    alert("Hello World");
+}
+            </pre
+        >
+        <time datetime="2025-08-12">August 12, 2025</time>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+          <li>Library Management System</li>
+          <li>AutoMob Mechanic</li>
+        </ul>
+        <ol type="A">
+          <li>Java Projects</li>
+          <li>IoT Projects</li>
+        </ol>
+        <dl>
+          <dt>HTML</dt>
+          <dd>Markup Language</dd>
+        </dl>
+
+        <table border="1">
+          <caption>
+            Project Stats
+          </caption>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Library Management</td>
+              <td>2024</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">End of List</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="media">
+        <h2>Media</h2>
+        <img
+          src="https://via.placeholder.com/150"
+          alt="Sample Image"
+          width="150"
+          height="150"
+        />
+        <figure>
+          <img src="https://via.placeholder.com/100" alt="Figure Image" />
+          <figcaption>Sample Figure</figcaption>
+        </figure>
+        <audio controls>
+          <source src="sample.mp3" type="audio/mpeg" />
+          Your browser does not support audio.
+        </audio>
+        <video width="320" height="240" controls>
+          <source src="sample.mp4" type="video/mp4" />
+          Your browser does not support video.
+        </video>
+        <iframe src="https://www.example.com" title="Example Site"></iframe>
+        <embed
+          src="sample.pdf"
+          type="application/pdf"
+          width="200"
+          height="200"
+        />
+        <object
+          data="sample.pdf"
+          type="application/pdf"
+          width="200"
+          height="200"
+        ></object>
+        <canvas
+          id="myCanvas"
+          width="200"
+          height="100"
+          style="border: 1px solid black"
+        ></canvas>
+      </section>
+
+      <section id="form">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Personal Info</legend>
+            Name: <input type="text" name="name" /><br />
+            Email: <input type="email" name="email" /><br />
+            Password: <input type="password" name="password" /><br />
+            Gender:
+            <input type="radio" name="gender" value="male" /> Male
+            <input type="radio" name="gender" value="female" /> Female<br />
+            Skills:
+            <input type="checkbox" name="skill" value="HTML" /> HTML
+            <input type="checkbox" name="skill" value="CSS" /> CSS<br />
+            Birthdate: <input type="date" name="birthdate" /><br />
+            Color: <input type="color" name="favcolor" /><br />
+            Range: <input type="range" min="0" max="10" /><br />
+            File: <input type="file" /><br />
+            Search: <input type="search" name="q" /><br />
+            URL: <input type="url" name="website" /><br />
+            Phone: <input type="tel" name="phone" /><br />
+            Number: <input type="number" name="quantity" /><br />
+            Time: <input type="time" name="time" /><br />
+            Week: <input type="week" name="week" /><br />
+            Month: <input type="month" name="month" /><br />
+            <label for="cars">Choose a car:</label>
+            <select id="cars" name="cars">
+              <optgroup label="Sports">
+                <option value="ferrari">Ferrari</option>
+              </optgroup>
+            </select>
+            <textarea name="message" rows="4" cols="30"></textarea><br />
+            <button type="submit">Submit</button>
+            <input type="reset" value="Reset" />
+          </fieldset>
+        </form>
+      </section>
+
+      <section id="obsolete">
+        <h2>Obsolete Tags (for practice only)</h2>
+        <marquee behavior="scroll" direction="left"
+          >This is a marquee text</marquee
+        >
+        <font color="red">This is font tag text</font>
+        <center>This is centered text</center>
+      </section>
+    </main>
+
+    <aside>
+      <details>
+        <summary>Click to see more about me</summary>
+        I love coding and learning new technologies.
+      </details>
+    </aside>
+
+    <footer>
+      <p>&copy; <span id="year">2025</span> Sahil Kangane</p>
+      <progress value="70" max="100"></progress>
+      <meter value="0.6">60%</meter>
+      <br />
+      <a href="mailto:sahilkangane619@gmail.com">Email Me</a>
+    </footer>
+
+    <script>
+      document.getElementById("year").innerText = new Date().getFullYear();
+    </script>
+  </body>
+</html>
